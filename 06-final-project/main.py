@@ -24,3 +24,5 @@ while choice != 0:
             else:
                 print("can't divide by zero!")
         print ()
+    else:
+        print ("Unknown option")
