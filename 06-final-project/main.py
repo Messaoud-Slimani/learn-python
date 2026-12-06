@@ -1,6 +1,6 @@
 choice = int
 while choice != 0:
-    # Print the menu
+    # menu, reading the choice and calculations (indented by 4 spaces)
     print("=== CALCULATOR ===")
     print("1. Add")
     print("2. Subtract")
@@ -24,5 +24,3 @@ while choice != 0:
             else:
                 print("can't divide by zero!")
         print ()
-    else:
-        print ("Unknown option")
